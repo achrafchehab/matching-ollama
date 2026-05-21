@@ -1,0 +1,11 @@
+uvicorn app:app --reload       ======> dans le terminal
+
+http://127.0.0.1:8000    =====> Get pour tester le fonctionnement de l'api
+
+
+http://127.0.0.1:8000/docs  ======> swagger documentation
+
+
+http://127.0.0.1:8000/match/4002  ======> pour tester le bon fonctionnement de match cv
+
+
